@@ -6,7 +6,7 @@ aiohttp==3.9.3
 aiosqlite==0.20.0
 beautifulsoup4==4.12.3
 openai==1.13.3
-langchain==0.1.10
+langchain==0.3.30
 chromadb==0.4.24
 tiktoken==0.6.0
 python-dotenv==1.0.1
